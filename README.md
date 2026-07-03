@@ -1,4 +1,4 @@
-# Audio Transcription Pipeline Task
+# Audio Transcription Pipeline Task for transcription
 
 ## Overviewgit
 This project implements a simple audio transcription service that converts speech into text using the open-source **Faster-Whisper** speech-to-text model. The service is built using **FastAPI** and exposes a REST API that accepts audio files, converts them into a standard format, transcribes the speech, and returns the transcript with timestamps.
